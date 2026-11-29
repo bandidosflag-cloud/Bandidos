@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T04:02:47+00:00",
+ "actualizado": "2026-11-29T12:54:52+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
   {
@@ -8598,7 +8598,7 @@
   {
    "rama": "FEMENIL",
    "division": "BRONZE",
-   "jugadores": 189,
+   "jugadores": 188,
    "categorias": [
     {
      "clave": "pts",
@@ -8661,19 +8661,19 @@
     {
      "clave": "int",
      "categoria": "Intercepciones",
-     "con_registro": 58,
+     "con_registro": 57,
      "valor_lider": 8,
      "nuestros": [
       {
        "jugador": "Mayred V.",
        "valor": 1,
-       "puesto": 33,
+       "puesto": 32,
        "empate": true
       },
       {
        "jugador": "Yuriney A.",
        "valor": 1,
-       "puesto": 33,
+       "puesto": 32,
        "empate": true
       }
      ]
