@@ -30,6 +30,7 @@ PATRON_NUESTRO = re.compile(r"bandid", re.I)
 SALIDA = Path(__file__).resolve().parent.parent / "app" / "data" / "liga.json"
 STATS_PARTIDOS = SALIDA.parent / "stats_partidos.json"          # lo lee la app
 SNAPSHOT = Path(__file__).resolve().parent / "estado" / "snapshot_stats.json"  # interno
+REPROGRAMADOS = Path(__file__).resolve().parent / "reprogramados.json"  # jornadas que la liga movió y Yarai aún no
 UA = "Mozilla/5.0 (BandidosApp; actualizacion diaria)"
 
 MESES = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6,
@@ -350,6 +351,29 @@ def slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
+def reprogramar(partidos, torneos=()):
+    """Aplica scripts/reprogramados.json: mueve los partidos sin resultado de una fecha a otra
+    (p. ej. la liga pospone por clima y avisa por WhatsApp antes de actualizar Yarai)."""
+    if not REPROGRAMADOS.exists():
+        return
+    dias = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
+    meses = list(MESES)
+    for r in json.loads(REPROGRAMADOS.read_text(encoding="utf-8")):
+        for p in partidos:
+            if p["fecha"] != r["de"] or p["estado"] != "Programado":
+                continue
+            if r.get("torneo") and p.get("torneo") != r["torneo"]:
+                continue
+            d = dt.date.fromisoformat(r["a"])
+            p["fecha"] = r["a"]
+            p["fecha_txt"] = f"{dias[d.weekday()]} {d.day} de {meses[d.month - 1]}"
+            if r.get("nota"):
+                p["nota"] = r["nota"]
+        for t in torneos:  # si era el último día del torneo, el torneo también termina después
+            if t.get("fin") == r["de"] and (not r.get("torneo") or t.get("slug") == r["torneo"]):
+                t["fin"] = r["a"]
+
+
 def id_partido(p) -> str:
     return slug(f"{p['fecha']}-{p['hora']}-{p['local']['nombre']}-{p['visita']['nombre']}-{p['division']}")
 
@@ -432,6 +456,7 @@ def main():
     if not salida["equipos"]:
         print("No se encontraron equipos nuestros; no se sobreescribe el archivo.", file=sys.stderr)
         sys.exit(1)
+    reprogramar(salida["partidos"], salida["torneos"])
     for p in salida["partidos"]:
         p["id"] = id_partido(p)
     estadisticas_por_partido(salida)
