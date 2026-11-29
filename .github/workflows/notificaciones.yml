@@ -6,7 +6,7 @@ on:
     # (el recordatorio de entreno sale en la primera corrida después de las 14:00 de Cuernavaca)
     - cron: "*/15 * * * *"
   workflow_dispatch: {}
-  push:                      # también corre al cambiar este archivo (para lanzarlo sin entrar a GitHub)
+  push:                      # también corre al cambiar este archivo (para lanzarlo sin entrar a GitHub, p. ej. avisos urgentes)
     branches: [main]
     paths: [".github/workflows/notificaciones.yml"]
 
