@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T03:44:51+00:00",
+ "actualizado": "2026-11-29T04:02:47+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
   {
@@ -7606,7 +7606,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-09-00-bravos-blancos-eternals-bronze"
@@ -7631,7 +7632,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-09-00-huskies-leonas-cies-bronze"
@@ -7656,7 +7658,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-09-50-all-stars-bravos-silver"
@@ -7681,7 +7684,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-09-50-moustache-sirenas-silver"
@@ -7706,7 +7710,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-09-50-blue-panthers-monkeys-bronze"
@@ -7731,7 +7736,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-09-50-dragons-luciernagas-bronze"
@@ -7756,7 +7762,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-10-40-eternals-bravos-blancos-silver"
@@ -7781,7 +7788,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": true,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-10-40-bandidos-titanes-silver"
@@ -7806,7 +7814,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-10-40-kaos-plateados-silver"
@@ -7831,7 +7840,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-10-40-huskies-chubby-bunny-silver"
@@ -7856,7 +7866,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-11-30-eternals-monkeys-bronze"
@@ -7881,7 +7892,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-11-30-stingers-hellen-keller-blue-panthers-bronze"
@@ -7906,7 +7918,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-12-20-bravos-wildcats-golden"
@@ -7931,7 +7944,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Semifinal",
+   "estado": "Programado",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-12-20-jfm-chubby-bunny-golden"
@@ -7956,7 +7970,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Final",
+   "estado": "Programado",
+   "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-11-30-finalista-1-finalista-2-silver"
@@ -7981,7 +7996,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Final",
+   "estado": "Programado",
+   "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-12-20-finalista-1-finalista-2-bronze"
@@ -8006,7 +8022,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Final",
+   "estado": "Programado",
+   "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-13-10-finalista-1-finalista-2-silver"
@@ -8031,7 +8048,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Final",
+   "estado": "Programado",
+   "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-14-00-finalista-1-finalista-2-bronze"
@@ -8056,7 +8074,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Final",
+   "estado": "Programado",
+   "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-14-00-finalista-1-finalista-2-silver"
@@ -8081,7 +8100,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Final",
+   "estado": "Programado",
+   "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-14-50-finalista-1-finalista-2-bronze"
@@ -8106,7 +8126,8 @@
     "pts": null,
     "gana": false
    },
-   "estado": "Final",
+   "estado": "Programado",
+   "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-11-29-14-50-finalista-1-finalista-2-golden"

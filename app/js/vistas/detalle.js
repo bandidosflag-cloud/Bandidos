@@ -1,6 +1,6 @@
 // Vista de un partido (se abre en la hoja inferior al tocar cualquier partido).
 import { M } from "../datos.js";
-import { esc, ico, escudo, fLarga, tagRama, uniformeImg, enlaceMapa, tarjetaPartido, jugadorPorNombre, avatar, ordinal, icoGCal } from "../ui.js";
+import { esc, ico, escudo, fLarga, tagRama, uniformeImg, enlaceMapa, tarjetaPartido, jugadorPorNombre, avatar, ordinal, icoGCal, etapa } from "../ui.js";
 
 const COLS = [["pts", "PTS"], ["pda", "PDA"], ["int", "INT"], ["sck", "SCK"]];
 
@@ -46,7 +46,7 @@ export function render(id) {
     <span class="peq muted">${f ? `${ordinal(f.pos)} · ${f.jg}-${f.jp}` : ""}</span></div>`;
 
   return `
-    <div class="flex entre"><div class="flex">${tagRama(p.rama, `${p.rama === "FEMENIL" ? "Femenil" : "Varonil"} ${p.division[0]}${p.division.slice(1).toLowerCase()}`)}<span class="peq muted">Jornada ${p.jornada ?? "–"}</span></div>${res}</div>
+    <div class="flex entre"><div class="flex">${tagRama(p.rama, `${p.rama === "FEMENIL" ? "Femenil" : "Varonil"} ${p.division[0]}${p.division.slice(1).toLowerCase()}`)}<span class="peq muted">${esc(etapa(p))}</span></div>${res}</div>
     <h2 id="hoja-titulo" class="sr-only">${esc(L.nombre)} vs ${esc(V.nombre)}</h2>
     <div class="detalle-marcador">
       ${lado(L, fl)}

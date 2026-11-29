@@ -152,7 +152,11 @@ def rol(st, seco):
         return
     nuevos.sort(key=lambda p: (p["fecha"], p["hora"]))
     jornadas = sorted({p["jornada"] for p in nuevos if p.get("jornada")})
-    titulo = f"Ya salió el rol{' de la jornada ' + str(jornadas[0]) if len(jornadas) == 1 else ''} 🏈"
+    fases = sorted({p["fase"] for p in nuevos if p.get("fase")})
+    if fases:
+        titulo = f"{' y '.join(fases)} 🏈"
+    else:
+        titulo = f"Ya salió el rol{' de la jornada ' + str(jornadas[0]) if len(jornadas) == 1 else ''} 🏈"
     partes = []
     for p in nuevos:
         rival = p["visita"]["nombre"] if re.search("bandid", p["local"]["nombre"], re.I) else p["local"]["nombre"]
@@ -195,7 +199,7 @@ def avisos(st, seco):
         k = clave(a)
         if k in ya:
             continue
-        titulo = "Aviso importante 📣" if re.fullmatch(r"(si|sí|x|yes)", (a.get("importante") or "").strip(), re.I) else "Aviso de Bandidos"
+        titulo = a.get("titulo") or ("Aviso importante 📣" if re.fullmatch(r"(si|sí|x|yes)", (a.get("importante") or "").strip(), re.I) else "Aviso de Bandidos")
         if enviar(titulo, a["texto"][:230], "avisos", filtros=filtro_rama(a.get("rama")), seco=seco) and not seco:
             ya.add(k)
     st["avisos"] = sorted(ya)

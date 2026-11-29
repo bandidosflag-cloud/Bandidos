@@ -1,6 +1,7 @@
 import { M, filtraRama } from "../datos.js";
 import { esc, ico, fCorta, escudo, ordinal, uniformeImg, enlaceMapa, tarjetaPartido, tagRama, icoGCal } from "../ui.js";
 import { tarjetaProximo } from "./inicio.js";
+import { seccionLlaves } from "./llave.js";
 
 function filaRival(e, nombre) {
   return e.tabla.find(f => f.equipo === nombre);
@@ -42,9 +43,10 @@ function fichaEquipo(e) {
 export function render(rama) {
   const equipos = filtraRama(M.equipos, rama).slice().sort((a, b) => (a.proximo?.dt || 9e15) - (b.proximo?.dt || 9e15));
   return `
-    <div class="eyebrow mt-8">Jornada siguiente</div>
+    <div class="eyebrow mt-8">${M.equipos.some(e => e.proximo?.fase) ? "Liguilla" : "Jornada siguiente"}</div>
     <h1 class="titulo-xl">Próximo<br><span class="suave">partido</span></h1>
     <section class="seccion">${tarjetaProximo(rama, { conLink: false })}</section>
+    ${seccionLlaves(rama)}
     <section class="seccion"><div class="seccion-cab"><h2>Por equipo</h2></div>
       <div class="lista">${equipos.map(fichaEquipo).join("")}</div>
     </section>

@@ -82,6 +82,10 @@ export function uniformeImg(u) {
   return u?.imagen ? `<img src="${esc(u.imagen)}" alt="${esc(u.nombre)}" loading="lazy">` : jersey(u);
 }
 
+// Etapa del partido: fase de liguilla (Semifinal, Final) o jornada
+export const etapa = p => p.fase || `Jornada ${p.jornada ?? "–"}`;
+export const etapaCorta = p => p.fase || `J${p.jornada ?? "–"}`;
+
 // ---------------- tarjeta de partido
 export function tarjetaPartido(p, { mostrarDiv = true } = {}) {
   const fin = p.estado === "Final";
@@ -96,7 +100,7 @@ export function tarjetaPartido(p, { mostrarDiv = true } = {}) {
     : cancel ? `<span class="res-badge X">CANCELADO</span>` : "";
   const cls = p.res === "G" ? "nuestro-g" : p.res === "P" ? "nuestro-p" : "";
   return `<div class="partido ${cls}" data-partido="${p.id}" role="button" tabindex="0" aria-label="${esc(L.nombre)} vs ${esc(V.nombre)}">
-    <div class="meta"><div class="izq">${mostrarDiv ? tagRama(p.rama, `${p.rama === "FEMENIL" ? "Fem" : "Var"} · ${p.division[0]}${p.division.slice(1).toLowerCase()}`) : ""}<span>${fin ? esc(fCorta(p.dt)) + " · " : ""}J${p.jornada ?? "–"} · ${esc(p.campo || "")}</span></div>${badge}</div>
+    <div class="meta"><div class="izq">${mostrarDiv ? tagRama(p.rama, `${p.rama === "FEMENIL" ? "Fem" : "Var"} · ${p.division[0]}${p.division.slice(1).toLowerCase()}`) : ""}<span>${fin ? esc(fCorta(p.dt)) + " · " : ""}${esc(etapaCorta(p))} · ${esc(p.campo || "")}</span></div>${badge}</div>
     <div class="enc">
       <div class="lado ${ladoCls(L, V)}">${escudo(L.nombre, p.rama, "sm")}<span class="n">${esc(L.nombre)}</span></div>
       ${centro}
@@ -122,7 +126,7 @@ export function lugarEvento(p) { return [p.sede, p.campo].filter(Boolean).join("
 export function detallesEvento(p) {
   const u = p.uniforme;
   return [
-    `Jornada ${p.jornada ?? "–"} · ${M.torneo?.nombre || "Flag Elite Cuernavaca"}`,
+    `${etapa(p)} · ${M.torneo?.nombre || "Flag Elite Cuernavaca"}`,
     `Uniforme: ${u ? u.nombre + (u.nota ? ` (${u.nota})` : "") : "por confirmar"}`,
     `Sede: ${[p.sede, p.campo].filter(Boolean).join(" · ")}`,
     `Ubicación: ${enlaceMapa(p.sede)}`,

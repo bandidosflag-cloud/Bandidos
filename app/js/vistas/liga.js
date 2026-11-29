@@ -1,5 +1,6 @@
 import { M, filtraRama } from "../datos.js";
 import { esc, ico, escudo, tarjetaPartido, hace, jugadorPorNombre, avatar, fCorta } from "../ui.js";
+import { llaves, llaveHTML } from "./llave.js";
 
 const st = { div: null, tab: "tabla", soloNuestros: false };
 
@@ -26,13 +27,14 @@ export function render(rama) {
     cuerpo = `${tablaHTML(e)}<p class="nota-pie">Orden de la liga: juegos ganados; si empatan, diferencia de puntos.</p>`;
   } else if (st.tab === "partidos") {
     const ps = e.partidos;
+    // grupos: "Jornada N" o la fase de liguilla, del más reciente al más viejo
     const porJ = {};
-    ps.forEach(p => (porJ[p.jornada ?? 0] ||= []).push(p));
-    const js = Object.keys(porJ).map(Number).sort((a, b) => b - a);
+    ps.forEach(p => (porJ[p.fase || `Jornada ${p.jornada ?? "–"}`] ||= []).push(p));
+    const js = Object.keys(porJ).sort((a, b) => (porJ[b][0].dt || 0) - (porJ[a][0].dt || 0));
     const pend = M.torneo?.rol_pendiente;
     cuerpo = `<div class="flex entre"><span class="peq muted">${ps.length} partidos de ${esc(e.nombre)} · ${e.jg}-${e.jp}</span></div>
       ${pend && !e.proximo ? `<div class="vacio mt-12"><b>Jornada ${pend}: rol pendiente</b>La liga aún no publica horarios y campos.</div>` : ""}
-      ${js.map(j => `<div class="jornada-cab"><h3>Jornada ${j}</h3><span>${esc(fCorta(porJ[j][0].dt))}</span></div>
+      ${js.map(j => `<div class="jornada-cab"><h3>${esc(j)}</h3><span>${esc(fCorta(porJ[j][0].dt))}</span></div>
         <div class="lista">${porJ[j].map(p => tarjetaPartido(p, { mostrarDiv: false })).join("")}</div>`).join("")}`;
   } else {
     cuerpo = rankingHTML(e) + bandidosTop(e);
@@ -43,6 +45,7 @@ export function render(rama) {
     <h1 class="titulo-xl">Flag Elite<br><span class="suave">Cuernavaca</span></h1>
     <div class="chips mt-16">${equipos.map(x => `<button class="chip" data-div="${x.key}" aria-pressed="${x.key === st.div}"><span class="punto" style="background:${x.fem ? "var(--pink)" : "var(--red)"}"></span>${esc(x.etiqueta)}</button>`).join("")}</div>
     <div class="seg mt-12" role="tablist">${[["tabla", "Tabla"], ["partidos", "Partidos"], ["lideres", "Líderes"]].map(([k, t]) => `<button data-tab="${k}" aria-pressed="${st.tab === k}">${t}</button>`).join("")}</div>
+    ${(() => { const l = llaves(e.rama).find(x => x.e.key === e.key); return l ? `<section class="mt-16">${llaveHTML(l)}</section>` : ""; })()}
     <section class="mt-16">${cuerpo}</section>
     <p class="pie-app">Actualizado ${esc(hace(M.liga.actualizado))} · Fuente: <a class="link" href="${esc(M.torneo?.url || M.liga.fuente)}" target="_blank" rel="noopener">Flag Elite Cuernavaca</a></p>`;
 }

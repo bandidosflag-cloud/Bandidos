@@ -1,5 +1,6 @@
 import { M, filtraRama, proximoDomingo } from "../datos.js";
-import { esc, ico, fLarga, fCorta, tarjetaPartido, escudo, ordinal, hace, uniformeImg, jugadorPorNombre, avatar, creditoVO } from "../ui.js";
+import { esc, ico, fLarga, fCorta, tarjetaPartido, escudo, ordinal, hace, uniformeImg, jugadorPorNombre, avatar, creditoVO, etapa } from "../ui.js";
+import { seccionLlaves } from "./llave.js";
 import * as Notif from "../notificaciones.js";
 
 // Avisos vigentes para la rama elegida, del más nuevo al más viejo (los importantes primero)
@@ -121,7 +122,7 @@ export function tarjetaProximo(rama, { conLink = true, foto = false } = {}) {
     const izq = nosLocal ? p.nos : p.rival, der = nosLocal ? p.rival : p.nos;
     const u = p.uniforme;
     return `<a ${conLink ? 'href="#/partido"' : ""} class="destacada con-partido" style="display:block">${foto ? capaFoto(rama, 1) : ""}
-      <div class="fila-top"><span class="tag blanco">Próximo · ${esc(p.equipo.etiqueta)}</span><span class="peq muted">Jornada ${p.jornada ?? "–"}</span></div>
+      <div class="fila-top"><span class="tag blanco">Próximo · ${esc(p.equipo.etiqueta)}</span><span class="peq muted">${esc(etapa(p))}</span></div>
       <div class="versus-grande">
         <div class="eq">${escudo(izq.nombre, p.rama)}<b>${esc(izq.nombre)}</b></div>
         <div class="hora-grande">${esc(p.hora)}<small>${esc(fCorta(p.dt))}</small></div>
@@ -196,6 +197,8 @@ export function render(rama) {
   ${tarjetaFrase()}
 
   <section class="seccion">${tarjetaProximo(rama, { foto: true })}</section>
+
+  ${seccionLlaves(rama)}
 
   ${tarjetaNotificaciones(rama)}
 

@@ -150,9 +150,11 @@ def leer_partidos(t: str, anio: int, mes_ini: int):
                 s = re.search(r'class="marcador">(.*?)</b>', contenido, re.S)
                 eq.append({"nombre": texto(n.group(1)) if n else "", "pts": num(s.group(1)) if s else None,
                            "gana": "gana" in clase})
-            est = re.search(r'class="carta-estado[^"]*">(.*?)</span>', b, re.S)
-            if est:
-                estado = texto(est.group(1))
+            # "carta-estado fase" = fase de liguilla (Semifinal, Final...); otra etiqueta = estado (Cancelado...)
+            est = re.search(r'class="carta-estado([^"]*)">(.*?)</span>', b, re.S)
+            fase = texto(est.group(2)) if est and "fase" in est.group(1).split() else ""
+            if est and not fase:
+                estado = texto(est.group(2))
             elif eq[0]["pts"] is not None:
                 estado = "Final"
             else:
@@ -166,6 +168,8 @@ def leer_partidos(t: str, anio: int, mes_ini: int):
                 "nota": ", ".join(c for c in campos if not c.lower().startswith("campo")),
                 "local": eq[0], "visita": eq[1], "estado": estado,
             }
+            if fase:
+                p["fase"] = fase
             p["nuestro"] = bool(PATRON_NUESTRO.search(eq[0]["nombre"]) or PATRON_NUESTRO.search(eq[1]["nombre"]))
             partidos.append(p)
     return partidos

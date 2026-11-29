@@ -677,3 +677,44 @@ table.tabla { width: 100%; border-collapse: collapse; font-size: 13.5px; font-va
 .botones.compactos .boton { flex: 1 1 auto; padding: 9px 11px; font-size: 12.5px; gap: 6px; white-space: nowrap; }
 .botones.compactos .boton svg { width: 15px; height: 15px; }
 @media (max-width: 360px) { .botones.compactos { gap: 5px; } .botones.compactos .boton { padding: 8px 6px; font-size: 11.5px; gap: 4px; } .botones.compactos .boton svg { width: 14px; height: 14px; } }
+
+/* ---------------- llave de liguilla ---------------- */
+.llave {
+  position: relative; overflow: hidden; border-radius: var(--r-lg); padding: 14px 12px 14px;
+  background:
+    radial-gradient(70% 55% at 50% 30%, rgba(201,162,74,.20), transparent 70%),
+    radial-gradient(120% 80% at 100% 0%, rgba(215,25,45,.22), transparent 60%),
+    linear-gradient(180deg, #16171B, #101114);
+  border: 1px solid rgba(255,255,255,.05);
+}
+.ll-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+.ll-semis { display: grid; grid-template-columns: 1fr 76px 1fr; align-items: center; gap: 6px; }
+.ll-trofeo { display: grid; place-items: center; }
+.ll-trofeo img { height: 128px; width: auto; filter: drop-shadow(0 10px 18px rgba(0,0,0,.6)) drop-shadow(0 0 16px rgba(201,162,74,.35)); }
+.ll-partido {
+  background: rgba(0,0,0,.32); border-radius: 14px; padding: 8px 9px; position: relative; min-width: 0;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.07);
+}
+.ll-partido.nuestro { box-shadow: inset 0 0 0 1.5px rgba(215,25,45,.75), 0 10px 22px -12px rgba(215,25,45,.7); }
+.llave.femenil .ll-partido.nuestro { box-shadow: inset 0 0 0 1.5px rgba(232,80,140,.75), 0 10px 22px -12px rgba(232,80,140,.7); }
+.ll-cab { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 4px; row-gap: 1px; font-size: 9px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; white-space: nowrap; }
+.ll-cab span:last-child { color: var(--text); letter-spacing: .02em; }
+.ll-eq { display: flex; align-items: center; gap: 6px; padding: 3px 0; font-size: 12.5px; font-weight: 600; min-width: 0; }
+.ll-eq + .ll-eq { border-top: 1px solid rgba(255,255,255,.06); }
+.ll-eq .ll-n { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ll-eq b { font-family: var(--f-display); font-size: 17px; font-variant-numeric: tabular-nums; }
+.ll-eq.nos .ll-n { color: #fff; }
+.ll-eq.gana .ll-n, .ll-eq.gana b { color: #fff; font-weight: 700; }
+.ll-eq.pierde { opacity: .45; }
+.ll-eq .escudo.xs { width: 22px; height: 22px; }
+.ll-vacio { color: var(--dim); font-size: 11px; }
+.ll-conector {
+  height: 16px; margin: 6px calc((100% - 76px) / 4 - 2px) 0; position: relative;
+  border: 2px solid rgba(201,162,74,.45); border-top: 0; border-radius: 0 0 12px 12px;
+}
+.ll-conector::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 10px; margin-left: -1px; background: rgba(201,162,74,.45); }
+.ll-final { width: 62%; min-width: 196px; margin: 10px auto 0; padding: 9px 11px; box-shadow: inset 0 0 0 1.5px rgba(201,162,74,.55), 0 12px 26px -14px rgba(201,162,74,.5); background: linear-gradient(180deg, rgba(201,162,74,.16), rgba(0,0,0,.35)); }
+.ll-final .ll-cab span:first-child { color: var(--gold); }
+.ll-final.nuestro { box-shadow: inset 0 0 0 1.5px rgba(201,162,74,.8), 0 12px 26px -12px rgba(215,25,45,.7); }
+.ll-partido[data-partido] { cursor: pointer; transition: transform .12s; }
+.ll-partido[data-partido]:active { transform: scale(.97); }
