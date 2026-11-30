@@ -1,18 +1,7 @@
 {
- "actualizado": "2026-11-29T14:48:39+00:00",
+ "actualizado": "2026-11-30T13:10:02+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
-  {
-   "slug": "elite-sunday-otono-2026",
-   "nombre": "Elite Sunday Otoño 2026",
-   "estado": "En curso",
-   "inicio": "2026-09-20",
-   "fin": "2026-12-06",
-   "url": "https://app.yarai.mx/flag-elite-cuernavaca/torneos/elite-sunday-otono-2026",
-   "equipos_total": 67,
-   "rol_pendiente": null,
-   "participamos": true
-  },
   {
    "slug": "tochito-kids-otono-2026",
    "nombre": "Tochito Kids Otoño 2026",
@@ -22,6 +11,17 @@
    "url": "https://app.yarai.mx/flag-elite-cuernavaca/torneos/tochito-kids-otono-2026",
    "equipos_total": 84,
    "participamos": false
+  },
+  {
+   "slug": "elite-sunday-otono-2026",
+   "nombre": "Elite Sunday Otoño 2026",
+   "estado": "Finalizado",
+   "inicio": "2026-09-20",
+   "fin": "2026-12-06",
+   "url": "https://app.yarai.mx/flag-elite-cuernavaca/torneos/elite-sunday-otono-2026",
+   "equipos_total": 67,
+   "rol_pendiente": null,
+   "participamos": true
   }
  ],
  "equipos": [
