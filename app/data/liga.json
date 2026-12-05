@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T03:50:30+00:00",
+ "actualizado": "2026-12-05T12:56:36+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
   {
@@ -7878,9 +7878,35 @@
    "fecha_txt": "dom 6 de dic",
    "hora": "11:00",
    "rama": "FEMENIL",
-   "division": "BRONZE",
+   "division": "GOLDEN",
    "sede": "Campo Prepa 1",
    "campo": "Campo 1",
+   "nota": "",
+   "local": {
+    "nombre": "JFM",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Chubby Bunny",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Semifinal",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-11-00-jfm-chubby-bunny-golden"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "12:00",
+   "rama": "FEMENIL",
+   "division": "BRONZE",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 2",
    "nota": "",
    "local": {
     "nombre": "Dragons",
@@ -7896,7 +7922,7 @@
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-11-00-dragons-luciernagas-bronze"
+   "id": "2026-12-06-12-00-dragons-luciernagas-bronze"
   },
   {
    "jornada": null,
@@ -7923,32 +7949,6 @@
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-13-00-bravos-wildcats-golden"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "13:00",
-   "rama": "FEMENIL",
-   "division": "GOLDEN",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 1",
-   "nota": "",
-   "local": {
-    "nombre": "JFM",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Chubby Bunny",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Semifinal",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-13-00-jfm-chubby-bunny-golden"
   },
   {
    "jornada": null,
@@ -8036,7 +8036,7 @@
    "rama": "FEMENIL",
    "division": "BRONZE",
    "sede": "Campo Prepa 1",
-   "campo": "Campo 2",
+   "campo": "Campo 4",
    "nota": "",
    "local": {
     "nombre": "Finalista 1",
@@ -8084,6 +8084,32 @@
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
+   "hora": "14:00",
+   "rama": "FEMENIL",
+   "division": "GOLDEN",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 2",
+   "nota": "",
+   "local": {
+    "nombre": "Finalista 1",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Finalista 2",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Final",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-14-00-finalista-1-finalista-2-golden"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
    "hora": "15:00",
    "rama": "VARONIL",
    "division": "BRONZE",
@@ -8105,32 +8131,6 @@
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-15-00-finalista-1-finalista-2-bronze"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "15:00",
-   "rama": "FEMENIL",
-   "division": "GOLDEN",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 2",
-   "nota": "",
-   "local": {
-    "nombre": "Finalista 1",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Finalista 2",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Final",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-15-00-finalista-1-finalista-2-golden"
   }
  ],
  "lideres": [
