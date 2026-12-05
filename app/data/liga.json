@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T02:24:48+00:00",
+ "actualizado": "2026-12-05T03:50:30+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
   {
@@ -7590,90 +7590,12 @@
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
-   "hora": "09:00",
-   "rama": "FEMENIL",
-   "division": "BRONZE",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 2",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
-   "local": {
-    "nombre": "Bravos Blancos",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Eternals",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Semifinal",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-09-00-bravos-blancos-eternals-bronze"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "09:00",
-   "rama": "FEMENIL",
-   "division": "BRONZE",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 3",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
-   "local": {
-    "nombre": "Huskies",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Leonas CIES",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Semifinal",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-09-00-huskies-leonas-cies-bronze"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "09:50",
+   "hora": "08:00",
    "rama": "VARONIL",
    "division": "SILVER",
    "sede": "Campo Prepa 1",
-   "campo": "Campo 2",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
-   "local": {
-    "nombre": "All Stars",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Bravos",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Semifinal",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-09-50-all-stars-bravos-silver"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "09:50",
-   "rama": "VARONIL",
-   "division": "SILVER",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 3",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
+   "campo": "Campo 4",
+   "nota": "",
    "local": {
     "nombre": "Moustache",
     "pts": null,
@@ -7688,200 +7610,18 @@
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-09-50-moustache-sirenas-silver"
+   "id": "2026-12-06-08-00-moustache-sirenas-silver"
   },
   {
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
-   "hora": "09:50",
-   "rama": "FEMENIL",
-   "division": "BRONZE",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 4",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
-   "local": {
-    "nombre": "Blue Panthers",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Monkeys",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Semifinal",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-09-50-blue-panthers-monkeys-bronze"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "09:50",
-   "rama": "FEMENIL",
-   "division": "BRONZE",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 1",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
-   "local": {
-    "nombre": "Dragons",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Luciérnagas",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Semifinal",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-09-50-dragons-luciernagas-bronze"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "10:40",
-   "rama": "FEMENIL",
-   "division": "SILVER",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 4",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
-   "local": {
-    "nombre": "Eternals",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Bravos Blancos",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Semifinal",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-10-40-eternals-bravos-blancos-silver"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "10:40",
-   "rama": "VARONIL",
-   "division": "SILVER",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 3",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
-   "local": {
-    "nombre": "Bandidos",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Titanes",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Semifinal",
-   "nuestro": true,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-10-40-bandidos-titanes-silver"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "10:40",
-   "rama": "VARONIL",
-   "division": "SILVER",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 2",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
-   "local": {
-    "nombre": "Kaos",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Plateados",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Semifinal",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-10-40-kaos-plateados-silver"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "10:40",
-   "rama": "FEMENIL",
-   "division": "SILVER",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 1",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
-   "local": {
-    "nombre": "Huskies",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Chubby Bunny",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Semifinal",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-10-40-huskies-chubby-bunny-silver"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "11:30",
-   "rama": "VARONIL",
-   "division": "BRONZE",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 3",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
-   "local": {
-    "nombre": "Eternals",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Monkeys",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Semifinal",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-11-30-eternals-monkeys-bronze"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "11:30",
+   "hora": "08:00",
    "rama": "VARONIL",
    "division": "BRONZE",
    "sede": "Campo Prepa 1",
    "campo": "Campo 1",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
+   "nota": "",
    "local": {
     "nombre": "Stingers Hellen Keller",
     "pts": null,
@@ -7896,18 +7636,278 @@
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-11-30-stingers-hellen-keller-blue-panthers-bronze"
+   "id": "2026-12-06-08-00-stingers-hellen-keller-blue-panthers-bronze"
   },
   {
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
-   "hora": "12:20",
+   "hora": "08:00",
+   "rama": "FEMENIL",
+   "division": "BRONZE",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 2",
+   "nota": "",
+   "local": {
+    "nombre": "Bravos Blancos",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Eternals",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Semifinal",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-08-00-bravos-blancos-eternals-bronze"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "08:00",
+   "rama": "FEMENIL",
+   "division": "BRONZE",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 3",
+   "nota": "",
+   "local": {
+    "nombre": "Huskies",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Leonas CIES",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Semifinal",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-08-00-huskies-leonas-cies-bronze"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "09:00",
+   "rama": "VARONIL",
+   "division": "SILVER",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 2",
+   "nota": "",
+   "local": {
+    "nombre": "All Stars",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Bravos",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Semifinal",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-09-00-all-stars-bravos-silver"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "09:00",
+   "rama": "FEMENIL",
+   "division": "BRONZE",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 4",
+   "nota": "",
+   "local": {
+    "nombre": "Blue Panthers",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Monkeys",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Semifinal",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-09-00-blue-panthers-monkeys-bronze"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "09:00",
+   "rama": "VARONIL",
+   "division": "SILVER",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 3",
+   "nota": "",
+   "local": {
+    "nombre": "Bandidos",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Titanes",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Semifinal",
+   "nuestro": true,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-09-00-bandidos-titanes-silver"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "09:00",
+   "rama": "FEMENIL",
+   "division": "SILVER",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 1",
+   "nota": "",
+   "local": {
+    "nombre": "Huskies",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Chubby Bunny",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Semifinal",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-09-00-huskies-chubby-bunny-silver"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "10:00",
+   "rama": "FEMENIL",
+   "division": "SILVER",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 4",
+   "nota": "",
+   "local": {
+    "nombre": "Eternals",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Bravos Blancos",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Semifinal",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-10-00-eternals-bravos-blancos-silver"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "10:00",
+   "rama": "VARONIL",
+   "division": "SILVER",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 2",
+   "nota": "",
+   "local": {
+    "nombre": "Kaos",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Plateados",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Semifinal",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-10-00-kaos-plateados-silver"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "11:00",
+   "rama": "VARONIL",
+   "division": "BRONZE",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 3",
+   "nota": "",
+   "local": {
+    "nombre": "Eternals",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Monkeys",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Semifinal",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-11-00-eternals-monkeys-bronze"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "11:00",
+   "rama": "FEMENIL",
+   "division": "BRONZE",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 1",
+   "nota": "",
+   "local": {
+    "nombre": "Dragons",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Luciérnagas",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Semifinal",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-11-00-dragons-luciernagas-bronze"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "13:00",
    "rama": "FEMENIL",
    "division": "GOLDEN",
    "sede": "Campo Prepa 1",
-   "campo": "Campo 1",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
+   "campo": "Campo 3",
+   "nota": "",
    "local": {
     "nombre": "Bravos",
     "pts": null,
@@ -7922,18 +7922,18 @@
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-12-20-bravos-wildcats-golden"
+   "id": "2026-12-06-13-00-bravos-wildcats-golden"
   },
   {
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
-   "hora": "12:20",
+   "hora": "13:00",
    "rama": "FEMENIL",
    "division": "GOLDEN",
    "sede": "Campo Prepa 1",
-   "campo": "Campo 2",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
+   "campo": "Campo 1",
+   "nota": "",
    "local": {
     "nombre": "JFM",
     "pts": null,
@@ -7948,18 +7948,18 @@
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-12-20-jfm-chubby-bunny-golden"
+   "id": "2026-12-06-13-00-jfm-chubby-bunny-golden"
   },
   {
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
-   "hora": "11:30",
+   "hora": "11:00",
    "rama": "VARONIL",
    "division": "SILVER",
    "sede": "Campo Prepa 1",
    "campo": "Campo 2",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
+   "nota": "",
    "local": {
     "nombre": "Finalista 1",
     "pts": null,
@@ -7974,18 +7974,18 @@
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-11-30-finalista-1-finalista-2-silver"
+   "id": "2026-12-06-11-00-finalista-1-finalista-2-silver"
   },
   {
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
-   "hora": "12:20",
+   "hora": "12:00",
    "rama": "FEMENIL",
-   "division": "BRONZE",
+   "division": "SILVER",
    "sede": "Campo Prepa 1",
    "campo": "Campo 3",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
+   "nota": "",
    "local": {
     "nombre": "Finalista 1",
     "pts": null,
@@ -8000,18 +8000,18 @@
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-12-20-finalista-1-finalista-2-bronze"
+   "id": "2026-12-06-12-00-finalista-1-finalista-2-silver"
   },
   {
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
-   "hora": "13:10",
+   "hora": "13:00",
    "rama": "VARONIL",
    "division": "SILVER",
    "sede": "Campo Prepa 1",
    "campo": "Campo 2",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
+   "nota": "",
    "local": {
     "nombre": "Finalista 1",
     "pts": null,
@@ -8026,7 +8026,7 @@
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-13-10-finalista-1-finalista-2-silver"
+   "id": "2026-12-06-13-00-finalista-1-finalista-2-silver"
   },
   {
    "jornada": null,
@@ -8036,8 +8036,8 @@
    "rama": "FEMENIL",
    "division": "BRONZE",
    "sede": "Campo Prepa 1",
-   "campo": "Campo 3",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
+   "campo": "Campo 2",
+   "nota": "",
    "local": {
     "nombre": "Finalista 1",
     "pts": null,
@@ -8060,10 +8060,10 @@
    "fecha_txt": "dom 6 de dic",
    "hora": "14:00",
    "rama": "FEMENIL",
-   "division": "SILVER",
+   "division": "BRONZE",
    "sede": "Campo Prepa 1",
-   "campo": "Campo 2",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
+   "campo": "Campo 3",
+   "nota": "",
    "local": {
     "nombre": "Finalista 1",
     "pts": null,
@@ -8078,18 +8078,18 @@
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-14-00-finalista-1-finalista-2-silver"
+   "id": "2026-12-06-14-00-finalista-1-finalista-2-bronze"
   },
   {
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
-   "hora": "14:50",
+   "hora": "15:00",
    "rama": "VARONIL",
    "division": "BRONZE",
    "sede": "Campo Prepa 1",
    "campo": "Campo 3",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
+   "nota": "",
    "local": {
     "nombre": "Finalista 1",
     "pts": null,
@@ -8104,18 +8104,18 @@
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-14-50-finalista-1-finalista-2-bronze"
+   "id": "2026-12-06-15-00-finalista-1-finalista-2-bronze"
   },
   {
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
-   "hora": "14:50",
+   "hora": "15:00",
    "rama": "FEMENIL",
    "division": "GOLDEN",
    "sede": "Campo Prepa 1",
    "campo": "Campo 2",
-   "nota": "Pospuesto por clima (era el dom 29 nov)",
+   "nota": "",
    "local": {
     "nombre": "Finalista 1",
     "pts": null,
@@ -8130,7 +8130,7 @@
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-14-50-finalista-1-finalista-2-golden"
+   "id": "2026-12-06-15-00-finalista-1-finalista-2-golden"
   }
  ],
  "lideres": [
