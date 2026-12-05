@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T13:10:02+00:00",
+ "actualizado": "2026-12-05T02:24:48+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
   {
@@ -8603,37 +8603,37 @@
     {
      "clave": "pts",
      "categoria": "Puntos anotados",
-     "con_registro": 88,
+     "con_registro": 87,
      "valor_lider": 80,
      "nuestros": [
       {
        "jugador": "María R.",
        "valor": 20,
-       "puesto": 25,
+       "puesto": 24,
        "empate": true
       },
       {
        "jugador": "Hannia B.",
        "valor": 12,
-       "puesto": 42,
+       "puesto": 41,
        "empate": true
       },
       {
        "jugador": "Fernanda M.",
        "valor": 12,
-       "puesto": 42,
+       "puesto": 41,
        "empate": true
       },
       {
        "jugador": "Mayred V.",
        "valor": 6,
-       "puesto": 63,
+       "puesto": 62,
        "empate": true
       },
       {
        "jugador": "Azul C.",
        "valor": 1,
-       "puesto": 81,
+       "puesto": 80,
        "empate": true
       }
      ]
@@ -8661,19 +8661,19 @@
     {
      "clave": "int",
      "categoria": "Intercepciones",
-     "con_registro": 57,
+     "con_registro": 58,
      "valor_lider": 8,
      "nuestros": [
       {
        "jugador": "Mayred V.",
        "valor": 1,
-       "puesto": 32,
+       "puesto": 33,
        "empate": true
       },
       {
        "jugador": "Yuriney A.",
        "valor": 1,
-       "puesto": 32,
+       "puesto": 33,
        "empate": true
       }
      ]
