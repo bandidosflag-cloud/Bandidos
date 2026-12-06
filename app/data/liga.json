@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T19:49:43+00:00",
+ "actualizado": "2026-12-06T21:43:15+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
   {
@@ -8014,15 +8014,16 @@
    "nota": "",
    "local": {
     "nombre": "All Stars",
-    "pts": 14,
+    "pts": 22,
     "gana": false
    },
    "visita": {
     "nombre": "Moustache",
-    "pts": 21,
+    "pts": 28,
     "gana": true
    },
-   "estado": "En vivo · 1er tiempo",
+   "estado": "Final",
+   "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-13-00-all-stars-moustache-silver"
@@ -8039,15 +8040,15 @@
    "nota": "",
    "local": {
     "nombre": "Bravos Blancos",
-    "pts": null,
-    "gana": false
+    "pts": 27,
+    "gana": true
    },
    "visita": {
     "nombre": "Leonas CIES",
-    "pts": null,
+    "pts": 0,
     "gana": false
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
@@ -8065,15 +8066,15 @@
    "nota": "",
    "local": {
     "nombre": "Luciérnagas",
-    "pts": null,
-    "gana": false
+    "pts": 30,
+    "gana": true
    },
    "visita": {
     "nombre": "Monkeys",
-    "pts": null,
+    "pts": 6,
     "gana": false
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
@@ -8091,16 +8092,15 @@
    "nota": "",
    "local": {
     "nombre": "JFM",
-    "pts": null,
-    "gana": false
+    "pts": 14,
+    "gana": true
    },
    "visita": {
     "nombre": "Wildcats",
-    "pts": null,
+    "pts": 6,
     "gana": false
    },
-   "estado": "Programado",
-   "fase": "Final",
+   "estado": "En vivo · 1er tiempo",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-14-00-jfm-wildcats-golden"
