@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T12:53:56+00:00",
+ "actualizado": "2026-12-06T15:41:08+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
   {
@@ -7598,15 +7598,15 @@
    "nota": "",
    "local": {
     "nombre": "Moustache",
-    "pts": null,
-    "gana": false
+    "pts": 16,
+    "gana": true
    },
    "visita": {
     "nombre": "Sirenas",
-    "pts": null,
+    "pts": 15,
     "gana": false
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
@@ -7624,15 +7624,15 @@
    "nota": "",
    "local": {
     "nombre": "Stingers Hellen Keller",
-    "pts": null,
-    "gana": false
+    "pts": 35,
+    "gana": true
    },
    "visita": {
     "nombre": "Blue Panthers",
-    "pts": null,
+    "pts": 26,
     "gana": false
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
@@ -7650,15 +7650,15 @@
    "nota": "",
    "local": {
     "nombre": "Bravos Blancos",
-    "pts": null,
-    "gana": false
+    "pts": 24,
+    "gana": true
    },
    "visita": {
     "nombre": "Eternals",
-    "pts": null,
+    "pts": 0,
     "gana": false
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
@@ -7676,15 +7676,15 @@
    "nota": "",
    "local": {
     "nombre": "Huskies",
-    "pts": null,
+    "pts": 0,
     "gana": false
    },
    "visita": {
     "nombre": "Leonas CIES",
-    "pts": null,
-    "gana": false
+    "pts": 1,
+    "gana": true
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
@@ -7702,16 +7702,15 @@
    "nota": "",
    "local": {
     "nombre": "All Stars",
-    "pts": null,
+    "pts": 12,
     "gana": false
    },
    "visita": {
     "nombre": "Bravos",
-    "pts": null,
+    "pts": 12,
     "gana": false
    },
-   "estado": "Programado",
-   "fase": "Semifinal",
+   "estado": "En vivo · 1er tiempo",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-09-00-all-stars-bravos-silver"
@@ -7728,16 +7727,15 @@
    "nota": "",
    "local": {
     "nombre": "Blue Panthers",
-    "pts": null,
+    "pts": 6,
     "gana": false
    },
    "visita": {
     "nombre": "Monkeys",
-    "pts": null,
-    "gana": false
+    "pts": 13,
+    "gana": true
    },
-   "estado": "Programado",
-   "fase": "Semifinal",
+   "estado": "En vivo · 2do tiempo",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-09-00-blue-panthers-monkeys-bronze"
@@ -7754,16 +7752,15 @@
    "nota": "",
    "local": {
     "nombre": "Bandidos",
-    "pts": null,
+    "pts": 0,
     "gana": false
    },
    "visita": {
     "nombre": "Titanes",
-    "pts": null,
-    "gana": false
+    "pts": 13,
+    "gana": true
    },
-   "estado": "Programado",
-   "fase": "Semifinal",
+   "estado": "En vivo · 1er tiempo",
    "nuestro": true,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-09-00-bandidos-titanes-silver"
@@ -7780,16 +7777,15 @@
    "nota": "",
    "local": {
     "nombre": "Huskies",
-    "pts": null,
-    "gana": false
+    "pts": 14,
+    "gana": true
    },
    "visita": {
     "nombre": "Chubby Bunny",
-    "pts": null,
+    "pts": 0,
     "gana": false
    },
-   "estado": "Programado",
-   "fase": "Semifinal",
+   "estado": "En vivo · 1er tiempo",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-09-00-huskies-chubby-bunny-silver"
