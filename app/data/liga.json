@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T21:43:15+00:00",
+ "actualizado": "2026-12-06T23:39:36+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
   {
@@ -10,7 +10,7 @@
    "fin": "2026-12-06",
    "url": "https://app.yarai.mx/flag-elite-cuernavaca/torneos/elite-sunday-otono-2026",
    "equipos_total": 67,
-   "rol_pendiente": null,
+   "rol_pendiente": 9,
    "participamos": true
   },
   {
@@ -8092,15 +8092,16 @@
    "nota": "",
    "local": {
     "nombre": "JFM",
-    "pts": 14,
+    "pts": 21,
     "gana": true
    },
    "visita": {
     "nombre": "Wildcats",
-    "pts": 6,
+    "pts": 12,
     "gana": false
    },
-   "estado": "En vivo · 1er tiempo",
+   "estado": "Final",
+   "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-14-00-jfm-wildcats-golden"
@@ -8117,15 +8118,15 @@
    "nota": "",
    "local": {
     "nombre": "Eternals",
-    "pts": null,
+    "pts": 0,
     "gana": false
    },
    "visita": {
     "nombre": "Stingers Hellen Keller",
-    "pts": null,
-    "gana": false
+    "pts": 32,
+    "gana": true
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
