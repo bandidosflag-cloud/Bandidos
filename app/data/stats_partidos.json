@@ -220,5 +220,171 @@
    }
   ],
   "registrado": "2026-11-22T19:46:19+00:00"
+ },
+ "2026-11-22-08-50-bandidos-colegio-jurista-silver": {
+  "equipo": "elite-sunday-otono-2026|VARONIL|SILVER",
+  "partidos": [
+   "2026-11-22-08-50-bandidos-colegio-jurista-silver",
+   "2026-12-06-09-00-bandidos-titanes-silver"
+  ],
+  "combinado": true,
+  "jugadores": [
+   {
+    "nombre": "Balam S.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Carlos G.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "César J.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Eduardo J.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Gael V.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Ilhan P.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Jose F.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Victor O.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Yael G.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   }
+  ],
+  "registrado": "2026-12-06T17:42:38+00:00"
+ },
+ "2026-12-06-09-00-bandidos-titanes-silver": {
+  "equipo": "elite-sunday-otono-2026|VARONIL|SILVER",
+  "partidos": [
+   "2026-11-22-08-50-bandidos-colegio-jurista-silver",
+   "2026-12-06-09-00-bandidos-titanes-silver"
+  ],
+  "combinado": true,
+  "jugadores": [
+   {
+    "nombre": "Balam S.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Carlos G.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "César J.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Eduardo J.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Gael V.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Ilhan P.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Jose F.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Victor O.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   },
+   {
+    "nombre": "Yael G.",
+    "pda": 0,
+    "pts": 0,
+    "sck": 0,
+    "int": 0,
+    "ast": 1
+   }
+  ],
+  "registrado": "2026-12-06T17:42:38+00:00"
  }
 }

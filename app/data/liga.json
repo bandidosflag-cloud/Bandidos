@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:41:08+00:00",
+ "actualizado": "2026-12-06T17:41:32+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
   {
@@ -448,7 +448,7 @@
      "pts": 6,
      "sck": 0,
      "int": 0,
-     "ast": 7
+     "ast": 8
     },
     {
      "numero": 99,
@@ -457,7 +457,7 @@
      "pts": 85,
      "sck": 0,
      "int": 0,
-     "ast": 7
+     "ast": 8
     },
     {
      "numero": 25,
@@ -466,7 +466,7 @@
      "pts": 36,
      "sck": 0,
      "int": 4,
-     "ast": 7
+     "ast": 8
     },
     {
      "numero": 50,
@@ -475,7 +475,7 @@
      "pts": 23,
      "sck": 0,
      "int": 0,
-     "ast": 7
+     "ast": 8
     },
     {
      "numero": 26,
@@ -484,7 +484,7 @@
      "pts": 20,
      "sck": 0,
      "int": 5,
-     "ast": 7
+     "ast": 8
     },
     {
      "numero": 9,
@@ -493,7 +493,7 @@
      "pts": 13,
      "sck": 0,
      "int": 0,
-     "ast": 7
+     "ast": 8
     },
     {
      "numero": 11,
@@ -511,7 +511,7 @@
      "pts": 0,
      "sck": 4,
      "int": 0,
-     "ast": 7
+     "ast": 8
     },
     {
      "numero": 3,
@@ -520,7 +520,7 @@
      "pts": 0,
      "sck": 0,
      "int": 3,
-     "ast": 6
+     "ast": 7
     },
     {
      "numero": 22,
@@ -529,7 +529,7 @@
      "pts": 0,
      "sck": 0,
      "int": 0,
-     "ast": 7
+     "ast": 8
     }
    ],
    "posicion": {
@@ -7702,15 +7702,16 @@
    "nota": "",
    "local": {
     "nombre": "All Stars",
-    "pts": 12,
-    "gana": false
+    "pts": 18,
+    "gana": true
    },
    "visita": {
     "nombre": "Bravos",
     "pts": 12,
     "gana": false
    },
-   "estado": "En vivo · 1er tiempo",
+   "estado": "Final",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-09-00-all-stars-bravos-silver"
@@ -7735,7 +7736,8 @@
     "pts": 13,
     "gana": true
    },
-   "estado": "En vivo · 2do tiempo",
+   "estado": "Final",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-09-00-blue-panthers-monkeys-bronze"
@@ -7760,7 +7762,8 @@
     "pts": 13,
     "gana": true
    },
-   "estado": "En vivo · 1er tiempo",
+   "estado": "Final",
+   "fase": "Semifinal",
    "nuestro": true,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-09-00-bandidos-titanes-silver"
@@ -7777,15 +7780,16 @@
    "nota": "",
    "local": {
     "nombre": "Huskies",
-    "pts": 14,
+    "pts": 20,
     "gana": true
    },
    "visita": {
     "nombre": "Chubby Bunny",
-    "pts": 0,
+    "pts": 7,
     "gana": false
    },
-   "estado": "En vivo · 1er tiempo",
+   "estado": "Final",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-09-00-huskies-chubby-bunny-silver"
@@ -7802,15 +7806,15 @@
    "nota": "",
    "local": {
     "nombre": "Eternals",
-    "pts": null,
-    "gana": false
+    "pts": 30,
+    "gana": true
    },
    "visita": {
     "nombre": "Bravos Blancos",
-    "pts": null,
+    "pts": 0,
     "gana": false
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
@@ -7828,15 +7832,15 @@
    "nota": "",
    "local": {
     "nombre": "Kaos",
-    "pts": null,
-    "gana": false
+    "pts": 30,
+    "gana": true
    },
    "visita": {
     "nombre": "Plateados",
-    "pts": null,
+    "pts": 0,
     "gana": false
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
@@ -7854,16 +7858,15 @@
    "nota": "",
    "local": {
     "nombre": "Eternals",
-    "pts": null,
-    "gana": false
+    "pts": 27,
+    "gana": true
    },
    "visita": {
     "nombre": "Monkeys",
-    "pts": null,
+    "pts": 13,
     "gana": false
    },
-   "estado": "Programado",
-   "fase": "Semifinal",
+   "estado": "En vivo · 1er tiempo",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-11-00-eternals-monkeys-bronze"
@@ -7880,19 +7883,44 @@
    "nota": "",
    "local": {
     "nombre": "JFM",
-    "pts": null,
-    "gana": false
+    "pts": 26,
+    "gana": true
    },
    "visita": {
     "nombre": "Chubby Bunny",
-    "pts": null,
+    "pts": 6,
     "gana": false
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-11-00-jfm-chubby-bunny-golden"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "11:00",
+   "rama": "VARONIL",
+   "division": "SILVER",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 2",
+   "nota": "",
+   "local": {
+    "nombre": "Kaos",
+    "pts": 31,
+    "gana": true
+   },
+   "visita": {
+    "nombre": "Titanes",
+    "pts": 14,
+    "gana": false
+   },
+   "estado": "En vivo · 2do tiempo",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-11-00-kaos-titanes-silver"
   },
   {
    "jornada": null,
@@ -7950,19 +7978,19 @@
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
-   "hora": "11:00",
+   "hora": "13:00",
    "rama": "VARONIL",
    "division": "SILVER",
    "sede": "Campo Prepa 1",
    "campo": "Campo 2",
    "nota": "",
    "local": {
-    "nombre": "Finalista 1",
+    "nombre": "All Stars",
     "pts": null,
     "gana": false
    },
    "visita": {
-    "nombre": "Finalista 2",
+    "nombre": "Moustache",
     "pts": null,
     "gana": false
    },
@@ -7970,7 +7998,33 @@
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-11-00-finalista-1-finalista-2-silver"
+   "id": "2026-12-06-13-00-all-stars-moustache-silver"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "14:00",
+   "rama": "FEMENIL",
+   "division": "BRONZE",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 4",
+   "nota": "",
+   "local": {
+    "nombre": "Bravos Blancos",
+    "pts": null,
+    "gana": false
+   },
+   "visita": {
+    "nombre": "Leonas CIES",
+    "pts": null,
+    "gana": false
+   },
+   "estado": "Programado",
+   "fase": "Final",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-14-00-bravos-blancos-leonas-cies-bronze"
   },
   {
    "jornada": null,
@@ -7997,58 +8051,6 @@
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-12-00-finalista-1-finalista-2-silver"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "13:00",
-   "rama": "VARONIL",
-   "division": "SILVER",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 2",
-   "nota": "",
-   "local": {
-    "nombre": "Finalista 1",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Finalista 2",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Final",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-13-00-finalista-1-finalista-2-silver"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
-   "hora": "14:00",
-   "rama": "FEMENIL",
-   "division": "BRONZE",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 4",
-   "nota": "",
-   "local": {
-    "nombre": "Finalista 1",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Finalista 2",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Final",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-14-00-finalista-1-finalista-2-bronze"
   },
   {
    "jornada": null,

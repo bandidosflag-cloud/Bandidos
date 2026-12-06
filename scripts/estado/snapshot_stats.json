@@ -296,7 +296,9 @@
    "2026-10-18-09-00-bandidos-dragons-silver",
    "2026-10-18-10-40-bravos-bandidos-silver",
    "2026-10-25-13-10-bandidos-titanes-silver",
-   "2026-11-08-08-00-jfm-bandidos-silver"
+   "2026-11-08-08-00-jfm-bandidos-silver",
+   "2026-11-22-08-50-bandidos-colegio-jurista-silver",
+   "2026-12-06-09-00-bandidos-titanes-silver"
   ],
   "jugadores": {
    "Eduardo J.": {
@@ -304,42 +306,42 @@
     "pts": 6,
     "sck": 0,
     "int": 0,
-    "ast": 7
+    "ast": 8
    },
    "Balam S.": {
     "pda": 0,
     "pts": 85,
     "sck": 0,
     "int": 0,
-    "ast": 7
+    "ast": 8
    },
    "Ilhan P.": {
     "pda": 0,
     "pts": 36,
     "sck": 0,
     "int": 4,
-    "ast": 7
+    "ast": 8
    },
    "Yael G.": {
     "pda": 0,
     "pts": 23,
     "sck": 0,
     "int": 0,
-    "ast": 7
+    "ast": 8
    },
    "Carlos G.": {
     "pda": 0,
     "pts": 20,
     "sck": 0,
     "int": 5,
-    "ast": 7
+    "ast": 8
    },
    "Victor O.": {
     "pda": 0,
     "pts": 13,
     "sck": 0,
     "int": 0,
-    "ast": 7
+    "ast": 8
    },
    "Uriel P.": {
     "pda": 0,
@@ -353,24 +355,24 @@
     "pts": 0,
     "sck": 4,
     "int": 0,
-    "ast": 7
+    "ast": 8
    },
    "Jose F.": {
     "pda": 0,
     "pts": 0,
     "sck": 0,
     "int": 3,
-    "ast": 6
+    "ast": 7
    },
    "Gael V.": {
     "pda": 0,
     "pts": 0,
     "sck": 0,
     "int": 0,
-    "ast": 7
+    "ast": 8
    }
   },
-  "fecha": "2026-11-18T05:58:27+00:00"
+  "fecha": "2026-12-06T17:42:38+00:00"
  },
  "elite-sunday-otono-2026|VARONIL|BRONZE": {
   "partidos": [
