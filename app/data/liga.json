@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T17:41:32+00:00",
+ "actualizado": "2026-12-06T19:49:43+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
   {
@@ -7866,7 +7866,8 @@
     "pts": 13,
     "gana": false
    },
-   "estado": "En vivo · 1er tiempo",
+   "estado": "Final",
+   "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-11-00-eternals-monkeys-bronze"
@@ -7909,7 +7910,7 @@
    "nota": "",
    "local": {
     "nombre": "Kaos",
-    "pts": 31,
+    "pts": 37,
     "gana": true
    },
    "visita": {
@@ -7917,7 +7918,8 @@
     "pts": 14,
     "gana": false
    },
-   "estado": "En vivo · 2do tiempo",
+   "estado": "Final",
+   "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-11-00-kaos-titanes-silver"
@@ -7934,19 +7936,45 @@
    "nota": "",
    "local": {
     "nombre": "Dragons",
-    "pts": null,
+    "pts": 7,
     "gana": false
    },
    "visita": {
     "nombre": "Luciérnagas",
-    "pts": null,
-    "gana": false
+    "pts": 8,
+    "gana": true
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-12-00-dragons-luciernagas-bronze"
+  },
+  {
+   "jornada": null,
+   "fecha": "2026-12-06",
+   "fecha_txt": "dom 6 de dic",
+   "hora": "12:00",
+   "rama": "FEMENIL",
+   "division": "SILVER",
+   "sede": "Campo Prepa 1",
+   "campo": "Campo 3",
+   "nota": "",
+   "local": {
+    "nombre": "Huskies",
+    "pts": 1,
+    "gana": true
+   },
+   "visita": {
+    "nombre": "Eternals",
+    "pts": 0,
+    "gana": false
+   },
+   "estado": "Final",
+   "fase": "Final",
+   "nuestro": false,
+   "torneo": "elite-sunday-otono-2026",
+   "id": "2026-12-06-12-00-huskies-eternals-silver"
   },
   {
    "jornada": null,
@@ -7960,15 +7988,15 @@
    "nota": "",
    "local": {
     "nombre": "Bravos",
-    "pts": null,
+    "pts": 0,
     "gana": false
    },
    "visita": {
     "nombre": "Wildcats",
-    "pts": null,
-    "gana": false
+    "pts": 30,
+    "gana": true
    },
-   "estado": "Programado",
+   "estado": "Final",
    "fase": "Semifinal",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
@@ -7986,16 +8014,15 @@
    "nota": "",
    "local": {
     "nombre": "All Stars",
-    "pts": null,
+    "pts": 14,
     "gana": false
    },
    "visita": {
     "nombre": "Moustache",
-    "pts": null,
-    "gana": false
+    "pts": 21,
+    "gana": true
    },
-   "estado": "Programado",
-   "fase": "Final",
+   "estado": "En vivo · 1er tiempo",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
    "id": "2026-12-06-13-00-all-stars-moustache-silver"
@@ -8030,32 +8057,6 @@
    "jornada": null,
    "fecha": "2026-12-06",
    "fecha_txt": "dom 6 de dic",
-   "hora": "12:00",
-   "rama": "FEMENIL",
-   "division": "SILVER",
-   "sede": "Campo Prepa 1",
-   "campo": "Campo 3",
-   "nota": "",
-   "local": {
-    "nombre": "Finalista 1",
-    "pts": null,
-    "gana": false
-   },
-   "visita": {
-    "nombre": "Finalista 2",
-    "pts": null,
-    "gana": false
-   },
-   "estado": "Programado",
-   "fase": "Final",
-   "nuestro": false,
-   "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-12-00-finalista-1-finalista-2-silver"
-  },
-  {
-   "jornada": null,
-   "fecha": "2026-12-06",
-   "fecha_txt": "dom 6 de dic",
    "hora": "14:00",
    "rama": "FEMENIL",
    "division": "BRONZE",
@@ -8063,12 +8064,12 @@
    "campo": "Campo 3",
    "nota": "",
    "local": {
-    "nombre": "Finalista 1",
+    "nombre": "Luciérnagas",
     "pts": null,
     "gana": false
    },
    "visita": {
-    "nombre": "Finalista 2",
+    "nombre": "Monkeys",
     "pts": null,
     "gana": false
    },
@@ -8076,7 +8077,7 @@
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-14-00-finalista-1-finalista-2-bronze"
+   "id": "2026-12-06-14-00-luciernagas-monkeys-bronze"
   },
   {
    "jornada": null,
@@ -8089,12 +8090,12 @@
    "campo": "Campo 2",
    "nota": "",
    "local": {
-    "nombre": "Finalista 1",
+    "nombre": "JFM",
     "pts": null,
     "gana": false
    },
    "visita": {
-    "nombre": "Finalista 2",
+    "nombre": "Wildcats",
     "pts": null,
     "gana": false
    },
@@ -8102,7 +8103,7 @@
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-14-00-finalista-1-finalista-2-golden"
+   "id": "2026-12-06-14-00-jfm-wildcats-golden"
   },
   {
    "jornada": null,
@@ -8115,12 +8116,12 @@
    "campo": "Campo 3",
    "nota": "",
    "local": {
-    "nombre": "Finalista 1",
+    "nombre": "Eternals",
     "pts": null,
     "gana": false
    },
    "visita": {
-    "nombre": "Finalista 2",
+    "nombre": "Stingers Hellen Keller",
     "pts": null,
     "gana": false
    },
@@ -8128,7 +8129,7 @@
    "fase": "Final",
    "nuestro": false,
    "torneo": "elite-sunday-otono-2026",
-   "id": "2026-12-06-15-00-finalista-1-finalista-2-bronze"
+   "id": "2026-12-06-15-00-eternals-stingers-hellen-keller-bronze"
   }
  ],
  "lideres": [
