@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T13:41:26+00:00",
+ "actualizado": "2026-12-12T02:44:30+00:00",
  "fuente": "https://app.yarai.mx/flag-elite-cuernavaca",
  "torneos": [
   {
@@ -7910,13 +7910,13 @@
    "nota": "",
    "local": {
     "nombre": "Kaos",
-    "pts": 37,
-    "gana": true
+    "pts": 14,
+    "gana": false
    },
    "visita": {
     "nombre": "Titanes",
-    "pts": 14,
-    "gana": false
+    "pts": 37,
+    "gana": true
    },
    "estado": "Final",
    "fase": "Final",
